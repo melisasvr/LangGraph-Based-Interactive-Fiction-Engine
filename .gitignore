@@ -1,0 +1,22 @@
+# Sensitive Information
+.env
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Flask/Development
+instance/
+.pytest_cache/
